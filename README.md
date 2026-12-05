@@ -11,7 +11,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
 ![JUnit](https://img.shields.io/badge/tested%20with-JUnit%206-25A162?logo=junit5&logoColor=white)
-![Status](https://img.shields.io/badge/status-work%20in%20progress-yellow)
+![Release](https://img.shields.io/github/v/release/sachachtrl/matchppl)
 
 </div>
 
@@ -19,7 +19,7 @@ Match People suggests members of a server to each other, one person at a time, b
 
 What the matching is *for* is up to each server — finding teammates, planning outings, meeting people — so admins configure everything: tags, access conditions and timings.
 
-> **Status: work in progress.** Matching, proposals, private channels and crash recovery work end to end.
+> **Status: stable.** Matching, proposals, private channels and crash recovery work end to end. Download the executable jar from the [latest release](https://github.com/sachachtrl/matchppl/releases/latest).
 
 ## Features
 
